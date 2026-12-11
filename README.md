@@ -1,5 +1,7 @@
 # Alzheimer's screening with a random forest in R
-Adjusting the literature baseline for recall, the same random forest misses 16 (of 757 positive) cases instead of 61. An experiment in R on [Rabie El Kharoua's public synthetic Alzheimer's dataset](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset), written as a three-person team project for CSC 659-859 at San Francisco State University, Summer 2025.
+After adjusting the Alzheimer's literature's baseline model for recall, we found the same random forest misses 16 (of 757 positive) cases instead of 61. 
+
+An experiment in R on [Rabie El Kharoua's public synthetic Alzheimer's dataset](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset), written as a three-person team project for CSC 659, _AI Explainability and Ethics_, at San Francisco State University (Summer 2025).
 
 ## Results
 
@@ -20,11 +22,10 @@ Rscript ablation.R         # regenerates results/ablation.csv
 ```
 
 ## Limits: limited verification & synthetic dataset
-- Trained on synthetic records. The label rate is 35% positive against roughly 0.3% in a real screening population, so we examine AUROC. There is also no subgroup fairness testing (dataset synthetic demographics).
+- Trained on synthetic records. The label rate is 35% positive against roughly 0.3% in a real screening population, so we examine AUROC.
+- There is also no subgroup fairness testing (dataset synthetic demographics).
 
 ## Contributions
-- [vb4r.com/projects/alzheimers-screening](https://vb4r.com/projects/alzheimers-screening/) — short public version
-- CSC 659, AI Explainability and Ethics at San Francisco State University (Summer 2025) 
 - I led the team and wrote `project.R`: the model, hyperparameter tuning, evaluation metrics and the literature comparison. Along with tuning & evaluation, Ahmad Harris wrote the ethics and trustworthiness audit, and Juan Mora wrote the motivation and the database audit.
 
 ## References
